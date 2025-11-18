@@ -43,7 +43,9 @@ pip install -r requirements.txt
 ### Running the System:
 ```bash
 # Update live data (optional, recommended)
-python update_data.py
+python data_fetcher.py
+python data_pipeline.py
+python satilite_data.py
 
 # Start the main application
 python main.py
